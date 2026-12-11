@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.3.0"
+  version: "2.3.1"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/titiler-stacapi/titiler_stacapi-${{ version }}.tar.gz
-  sha256: 17dff115bcd97eb5ae9708e86c59de4489c9760650d06ed5fdca9db68d738d72
+  sha256: da0615a5da3807819173222c45da12da2a086a4b736d341ec28ef9ca00173fea
 
 build:
   number: 0
